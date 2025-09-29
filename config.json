@@ -4,8 +4,8 @@
     "crew_port": 20001,
     "adk_port": 20002,
     "nft": {
-        "metadata_path": "/Users/rameshsubramani/Downloads/sample.json",
-        "artifact_path": "/Users/rameshsubramani/Downloads/Bugs.pdf",
+        "metadata_path": "path/to/your/metadata.json",
+        "artifact_path": "path/to/your/artifact",
         "password": "mypassword",
         "timeout": 100.0,
         "data": "new responses",
